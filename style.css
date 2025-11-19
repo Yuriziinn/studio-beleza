@@ -1,0 +1,152 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Limelight&family=Poiret+One&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Jura:wght@300..700&family=Limelight&family=Poiret+One&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Jura:wght@300..700&family=Limelight&family=Poiret+One&family=WindSong:wght@400;500&display=swap');
+
+
+body {
+    margin: 0;
+    font-family: "Comic Sans MS", cursive, sans-serif;
+}
+
+header {
+    background-color: #e3c0b3; 
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-family: 'Poiret One';
+    font-size: 80px;
+    color: #ffffff; 
+}
+
+h2{
+    font-family: 'Poiret One';
+    font-size: 55px;
+    color: #FFFFFF;
+    text-align: center;
+}
+
+p{
+    font-family: 'Jura' ;
+    font-size: 30px;
+    color: #FFFFFF;
+    text-align: center;
+}
+
+.contact h2{
+    font-family: 'WindSong' ;
+    font-weight: 300;
+    font-size: 70px;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    margin: 0 10px;
+    font-family: 'Jura' ;
+    text-decoration: none;
+    color: #ffffff; 
+    font-size: 18px;
+}
+
+.banner {
+    font-family: 'WindSong';
+    min-height: 400px;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(0deg, rgba(184, 237, 242, 1) 0%, rgba(227, 192, 179, 1) 100%); 
+
+    color: #ffffff; 
+    font-size: 90px;
+    text-align: center;
+    flex-direction: column;
+}
+
+.banner img{
+    height: 500px;
+    border-radius: 40px;
+    border: #FFFFFF 2px solid ;
+}
+
+.services {
+    background-color: #B8EDF2; 
+    padding: 40px;
+    line-height: 1.1;
+}
+
+.services p {
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.team {
+    background: #E3C0B3;
+background: linear-gradient(0deg, rgba(227, 192, 179, 1) 0%, rgba(184, 237, 242, 1) 100%);
+    padding: 40px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.team div {
+    text-align: center;
+}
+
+.team img {
+    width: 200px;
+    height: 200px;
+    margin-bottom: 10px;
+}
+
+.team p {
+    font-family: 'Jura';
+    font-size: 40px;
+    color: #FFFFFF;
+}
+
+.contact {
+    background-color: #E3C0B3; 
+    padding: 40px;
+}
+
+.contact input, .contact textarea {
+    display: block;
+    width: 80%;
+    margin-bottom: 10px;
+    padding: 5px;
+    border: 1px solid #FF0000; 
+}
+
+hr{
+    background-color: #B8EDF2;
+    margin: 0;
+    border: #FFFFFF solid 1px;
+}
+
+.contact button {
+    background-color: #FF0000; 
+    color: #FF0000;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+footer {
+    background-color: #E3C0B3; 
+    text-align: center;
+    padding: 20px;
+    font-family: "Comic Sans MS", cursive;
+}
+
+footer a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 5px;
+}
